@@ -1,5 +1,3 @@
-Welcome to the UnityInvokeAI wiki!
-
 ### UI
 - **Prompt** : Enter your text prompt here
 - **Generate** : Submit prompt to webui and start generating image

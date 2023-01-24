@@ -1,0 +1,1 @@
+- https://github.com/dobrado76/Stable-Diffusion-Unity-Integration

@@ -1,1 +1,2 @@
+- https://github.com/witchpot-studio/stable-diffusion-for-unity
 - https://github.com/dobrado76/Stable-Diffusion-Unity-Integration
